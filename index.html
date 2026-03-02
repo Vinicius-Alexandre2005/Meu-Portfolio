@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seu Nome • Portfólio</title>
+    <meta name="description" content="Portfólio de Seu Nome — projetos em HTML, CSS, JavaScript e Node.js." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="#topo" aria-label="Voltar ao topo">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__text">Vinícius</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+            <span class="nav__toggleLine"></span>
+            <span class="nav__toggleLine"></span>
+            <span class="nav__toggleLine"></span>
+            <span class="sr-only">Abrir menu</span>
+          </button>
+
+          <ul class="nav__menu" id="navMenu">
+            <li><a class="nav__link" href="#sobre">Sobre</a></li>
+            <li><a class="nav__link" href="#skills">Skills</a></li>
+            <li><a class="nav__link" href="#projetos">Projetos</a></li>
+            <li><a class="nav__link" href="#links">Links</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="progress" id="progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="topo">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="kicker">Programador • HTML • CSS • JS • Node</p>
+            <h1>Olá, eu sou <span class="accent">Vinícius Alexandre</span>.</h1>
+            <p class="hero__lead">
+              Construo interfaces e APIs simples e bem feitas. Curto transformar ideia em produto,
+              com código limpo, responsivo e fácil de manter.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn" href="#projetos">Ver projetos</a>
+              <a class="btn btn--ghost" href="#links">Meus links</a>
+            </div>
+            </div>
+          </div> 
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="container">
+          <div class="section__head">
+            <h2>Sobre</h2>
+          </div>
+
+          <div class="about about--single">
+            <div class="about__box">
+              <p>
+                Sou desenvolvedor com foco em web. Gosto de criar interfaces rápidas e acessíveis e
+                APIs bem organizadas. Tenho projetos pessoais e estudo constante.
+              </p>
+              <p>
+                Busco oportunidades para crescer como dev, contribuindo com código bem feito,
+                organização e vontade de aprender.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section__head">
+            <h2>Skills</h2>
+          </div>
+
+          <div class="skills skills--two">
+            <div class="skill">
+              <h3>Front-end</h3>
+              <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="skill">
+              <h3>Back-end</h3>
+              <div class="tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projetos">
+        <div class="container">
+          <div class="section__head">
+            <h2>Projetos</h2>
+          </div>
+
+          <div class="projects" id="projectsGrid">
+            <!-- DUPLICA esse bloco e preenche com seus projetos -->
+            <article class="project card reveal">
+              <div class="project__meta">
+                <span class="pill">Tipo</span>
+                <span class="muted">Tool</span>
+              </div>
+              <h3>Calculadora do Ddtank</h3>
+              <p>
+                Uma ferramenta de treino para jogadores de ddtank, a qual dá a força perfeita com base nas variáveis solicitadas.
+              </p>
+              <div class="project__actions">
+                <a class="btn btn--small" href="https://vinicius-alexandre2005.github.io/Calculadora-Ddt/" target="_blank" rel="noreferrer">Ver projeto</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="links">
+        <div class="container">
+          <div class="section__head">
+            <h2>Links</h2>
+          </div>
+
+          <div class="linksGrid">
+            <a class="linkRow card reveal" href="mailto:vinimendes291@hotmail.com">📧 vinimendes291@hotmail.com</a>
+            <a class="linkRow card reveal" href="https://github.com/Vinicius-Alexandre2005" target="_blank" rel="noreferrer">💻 GitHub</a>
+            <a class="linkRow card reveal" href="https://www.linkedin.com/in/vin%C3%ADcius-alexandre-486067322/" target="_blank" rel="noreferrer">🔗 LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="muted tiny">© <span id="year"></span> Vinícius Alexandre. Feito com HTML, CSS e JS.</p>
+        <a class="muted tiny" href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
